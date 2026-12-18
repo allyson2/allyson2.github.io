@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "books": "Libros",
+    "talks": "Conferencias",
+    "data": "Datos y tecnología",
+    "contact": "Contacto",
+    "projects": "Proyectos"
+  },
+  "hero": {
+    "kicker": "Portafolio personal · Literatura · Educación · Datos",
+    "title": "Historias que conectan.",
+    "highlight": "Datos que transforman.",
+    "description": "Soy escritora, educadora intercultural y profesional del área de datos. Uno creatividad, educación y tecnología para crear puentes entre personas, ideas y culturas.",
+    "ctaBooks": "Descubre mis libros",
+    "ctaAbout": "Sobre mí",
+    "languages": "Disponible en portugués, español, inglés y quechua",
+    "visualLabel": "Pensamiento interdisciplinario",
+    "cardLabel": "Trabajo en distintas áreas"
+  },
+  "about": {
+    "eyebrow": "Quién soy",
+    "title": "Entre culturas, historias y tecnología.",
+    "body": "Mi trayectoria reúne educación intercultural bilingüe, literatura y el universo de los datos. Creo en el poder de las historias para ampliar perspectivas y en el poder de los datos para apoyar mejores decisiones.",
+    "detail": "Este espacio presenta mi trayectoria, publicaciones, conferencias, proyectos y competencias técnicas. Personaliza este texto con tu formación, experiencia y propósito."
+  },
+  "books": {
+    "eyebrow": "Autoría",
+    "title": "Novelas",
+    "title2": "Libros infantiles",
+    "subtitle": "Historias para distintas edades, temas y caminos.",
+    "subtitle2": "Historias para niños."
+  },
+  "talks": {
+    "eyebrow": "Compartir conocimiento",
+    "title": "Conferencias y talleres",
+    "subtitle": "Conversaciones que inspiran reflexión y cambio."
+  },
+  "data": {
+    "eyebrow": "Tecnología y análisis",
+    "title": "Datos convertidos en decisiones.",
+    "body": "Experiencia e interés en ingeniería y análisis de datos, integración, transformación, visualización y comunicación de resultados. Actualiza esta sección con proyectos y enlaces."
+  },
+  "contact": {
+    "eyebrow": "¿Conversamos?",
+    "title": "Una buena idea comienza con una conversación.",
+    "body": "Para invitaciones, alianzas, eventos y oportunidades profesionales.",
+    "cta": "Contáctame"
+  },
+  "common": {
+    "viewAll": "Ver todos"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados."
+  },
+  "projects": {
+    "eyebrow": "Portafolio técnico",
+    "title": "Proyectos de datos",
+    "subtitle": "Casos de estudio, arquitectura y soluciones tecnológicas."
+  }
+}

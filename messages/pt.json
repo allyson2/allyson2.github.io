@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "about": "Sobre",
+    "books": "Livros",
+    "talks": "Palestras",
+    "data": "Dados & tecnologia",
+    "contact": "Contato",
+    "projects": "Projetos"
+  },
+  "hero": {
+    "kicker": "Portfólio pessoal · Literatura · Educação · Dados",
+    "title": "Histórias que conectam.",
+    "highlight": "Dados que transformam.",
+    "description": "Sou escritora, educadora intercultural e profissional da área de dados. Uno criatividade, educação e tecnologia para construir pontes entre pessoas, ideias e culturas.",
+    "ctaBooks": "Conheça meus livros",
+    "ctaAbout": "Sobre mim",
+    "languages": "Disponível em português, espanhol, inglês e quéchua",
+    "visualLabel": "Pensamento interdisciplinar",
+    "cardLabel": "Atuação em diferentes áreas"
+  },
+  "about": {
+    "eyebrow": "Quem sou",
+    "title": "Entre culturas, histórias e tecnologia.",
+    "body": "Minha trajetória reúne educação intercultural bilíngue, literatura e o universo de dados. Acredito no poder das histórias para ampliar perspectivas e no poder dos dados para apoiar decisões melhores.",
+    "detail": "Este espaço apresenta minha trajetória, minhas publicações, palestras, projetos e competências técnicas. Personalize este texto com sua formação, experiências, conquistas e propósito."
+  },
+  "books": {
+    "eyebrow": "Autoria",
+    "title": "Romances",
+    "title2": "Livros infantis",
+    "subtitle": "Histórias para diferentes idades, temas e jornadas.",
+    "subtitle2": "Histórias para crianças."
+  },
+  "talks": {
+    "eyebrow": "Compartilhar conhecimento",
+    "title": "Palestras e oficinas",
+    "subtitle": "Conversas que inspiram reflexão e mudança."
+  },
+  "data": {
+    "eyebrow": "Tecnologia & análise",
+    "title": "Dados transformados em decisões.",
+    "body": "Experiência e interesse em engenharia e análise de dados, integração, transformação, visualização e comunicação de resultados. Atualize esta seção com projetos, estudos de caso e links para GitHub ou dashboards."
+  },
+  "contact": {
+    "eyebrow": "Vamos conversar?",
+    "title": "Uma boa ideia começa com uma conversa.",
+    "body": "Para convites, parcerias, eventos e oportunidades profissionais.",
+    "cta": "Entre em contato"
+  },
+  "common": {
+    "viewAll": "Ver todos"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados."
+  },
+  "projects": {
+    "eyebrow": "Construir ideias",
+    "title": "Projetos e oficinas",
+    "subtitle": "Estudos de caso, arquitetura e soluções em tecnologia."
+  }
+}

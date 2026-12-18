@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #202b24;
+  --muted: #687168;
+  --paper: #f5f3ec;
+  --paper-deep: #eae8dd;
+  --green: #244b38;
+  --green-dark: #172d23;
+  --sage: #c9d2c2;
+  --clay: #b76d50;
+  --line: #dcded4;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; }
+::selection { background: #d5dfcf; color: #172d23; }
+.container { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+.eyebrow {
+  color: var(--clay); font-family: Arial, sans-serif; font-size: .68rem;
+  font-weight: 800; letter-spacing: .19em; text-transform: uppercase;
+}
+.display {
+  font-size: clamp(3.25rem, 7.3vw, 7.2rem); line-height: .91;
+  letter-spacing: -.065em; font-weight: 500;
+}
+.section-title {
+  font-size: clamp(2.35rem, 4.5vw, 4.2rem); line-height: .98;
+  letter-spacing: -.055em; font-weight: 500;
+}
+.sans { font-family: Arial, Helvetica, sans-serif; }
+.card { border: 1px solid var(--line); background: #fbfaf6; overflow: hidden; }
+.pill {
+  border: 1px solid #d7dbd0; border-radius: 999px; padding: 7px 12px;
+  font-family: Arial, sans-serif; font-size: .72rem; color: #566258;
+}
+.editorial-rule { border-top: 1px solid var(--line); }
+.studio-mark { font-family: Arial, sans-serif; letter-spacing: -.06em; font-weight: 800; }

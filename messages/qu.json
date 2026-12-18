@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "about": "Ñuqamanta",
+    "books": "Liwrukuna",
+    "talks": "Rimanakuykuna",
+    "data": "Datos y tecnología",
+    "contact": "Rimay",
+    "projects": "Proyectokuna"
+  },
+  "hero": {
+    "kicker": "Ñuqap portafolion · Qillqay · Yachachiy · Datos",
+    "title": "Willakuykuna tinkuchinku.",
+    "highlight": "Datos tikrachinku.",
+    "description": "Qillqaqmi kani, iskay simipi yachachiqmi kani, hinallataq datos llamkaypi rurani. Yachayta, qillqayta, tecnología nisqantawan huñuni.",
+    "ctaBooks": "Liwrukunayta qhaway",
+    "ctaAbout": "Ñuqamanta",
+    "languages": "Portugués, español, inglés, quechua simikunapi",
+    "visualLabel": "Huñusqa yuyay",
+    "cardLabel": "Achka yachaykunapi llamkay"
+  },
+  "about": {
+    "eyebrow": "Pim kani",
+    "title": "Kawsaykunapura, willakuykunapura, tecnología.",
+    "body": "Ñuqap ñanqa iskay simipi yachachiyta, qillqayta, datos yachaytawan huñun. Willakuykunaqa yuyaykunata mast'arinku; datosñataq allin akllaykunata yanapan.",
+    "detail": "Kaypi ñawpaq purisqayta, liwrukunayta, rimanakuykunayta, proyectokunata, yachaykunaytawan riqsichiy."
+  },
+  "books": {
+    "eyebrow": "Qillqay",
+    "title": "Liwrukuna",
+    "title2": "Liwrukuna",
+    "subtitle": "Imaymana watayuq runakunapaq willakuykuna.",
+    "subtitle2": "Imaymana watayuq runakunapaq willakuykuna."
+  },
+  "talks": {
+    "eyebrow": "Yachay qunakuy",
+    "title": "Rimanakuykuna",
+    "subtitle": "Yuyaymanayta kallpachaq rimaykuna."
+  },
+  "data": {
+    "eyebrow": "Tecnología",
+    "title": "Datosmanta allin akllaykunaman.",
+    "body": "Datos huñuy, tikray, qhawachiy, willaykunata sut'ichiy. Kaypi proyectokunata, rurasqakunata, GitHub nisqaman tinkisqakunata yapay."
+  },
+  "contact": {
+    "eyebrow": "Rimasun",
+    "title": "Allin yuyayqa rimaywan qallarin.",
+    "body": "Invitación, yanapanakuy, eventokuna, llamkay oportunidades nisqapaq.",
+    "cta": "Rimay"
+  },
+  "common": {
+    "viewAll": "Llapanta qhaway"
+  },
+  "footer": {
+    "rights": "Llapa hayñikuna waqaychasqa."
+  },
+  "projects": {
+    "eyebrow": "Tecnología rurasqakuna",
+    "title": "Datos proyectokuna",
+    "subtitle": "Estudio de casos, arquitectura, tecnología solucionkuna."
+  }
+}

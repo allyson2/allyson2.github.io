@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "about": "About",
+    "books": "Books",
+    "talks": "Speaking",
+    "data": "Data & technology",
+    "contact": "Contact",
+    "projects": "Projects"
+  },
+  "hero": {
+    "kicker": "Personal portfolio · Literature · Education · Data",
+    "title": "Stories that connect.",
+    "highlight": "Data that transforms.",
+    "description": "I am a writer, intercultural educator, and data professional. I bring creativity, education, and technology together to build bridges between people, ideas, and cultures.",
+    "ctaBooks": "Explore my books",
+    "ctaAbout": "About me",
+    "languages": "Available in Portuguese, Spanish, English, and Quechua",
+    "visualLabel": "Interdisciplinary thinking",
+    "cardLabel": "Working across disciplines"
+  },
+  "about": {
+    "eyebrow": "Who I am",
+    "title": "Between cultures, stories, and technology.",
+    "body": "My background brings together bilingual intercultural education, literature, and the world of data. I believe stories broaden perspectives and data helps people make better decisions.",
+    "detail": "This space introduces my background, publications, talks, projects, and technical skills. Personalize it with your education, experience, achievements, and purpose."
+  },
+  "books": {
+    "eyebrow": "Writing",
+    "title": "Novels",
+    "title2": "Children Books",
+    "subtitle": "Stories for different ages, themes, and journeys.",
+    "subtitle2": "Stories for different ages, themes, and journeys."
+  },
+  "talks": {
+    "eyebrow": "Sharing knowledge",
+    "title": "Talks and workshops",
+    "subtitle": "Conversations that inspire reflection and change."
+  },
+  "data": {
+    "eyebrow": "Technology & analytics",
+    "title": "Turning data into decisions.",
+    "body": "Experience and interests in data engineering and analytics, integration, transformation, visualization, and communicating insights. Add projects, case studies, and GitHub or dashboard links."
+  },
+  "contact": {
+    "eyebrow": "Let's talk",
+    "title": "A good idea starts with a conversation.",
+    "body": "For speaking invitations, partnerships, events, and professional opportunities.",
+    "cta": "Get in touch"
+  },
+  "common": {
+    "viewAll": "View all"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "projects": {
+    "eyebrow": "Technical portfolio",
+    "title": "Data projects",
+    "subtitle": "Case studies, architecture, and technology solutions."
+  }
+}
